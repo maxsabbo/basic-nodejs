@@ -8,7 +8,7 @@ console.log(process.arch);
 // console.log("Process ID:", process.pid);
 // console.log("Node.js executable path:", process.execPath);
 
-console.log("Environment Variables:", process.env);
+console.log("Environment Variables: hello");
 
 process.on('exit', (code) => {
     console.log(`About to exit with code: ${code}`);
